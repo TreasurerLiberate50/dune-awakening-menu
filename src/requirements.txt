@@ -1,0 +1,4 @@
+# runtime pins for dune-awakening-menu (hwdd-7ba18a)
+click>=8,<9
+tomli; python_version < '3.11'
+# vp9c-9873
